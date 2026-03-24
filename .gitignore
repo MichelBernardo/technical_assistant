@@ -1,3 +1,4 @@
 config.yaml
-technical_assistant/src/__pycache__
-technical_assistant/ui/__pycache__
+src/__pycache__
+ui/__pycache__
+venv

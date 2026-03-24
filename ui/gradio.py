@@ -25,8 +25,8 @@ def chat_interface(message, history):
 
 demo = gr.ChatInterface(
     fn=chat_interface,
-    title="Suporte Técnico FXP-2000",
-    description="Assistente especializado em Nobreaks FXP. Consulte manuais e tire dúvidas técnicas.",
-    examples=["Qual a autonomia?", "O que é o erro E03?"],
-    textbox=gr.Textbox(placeholder="Digite sua dúvida aqui...", container=False, scale=7),
+    title="Technical Assistant FXP-2000",
+    description="Specialized assistant for FXP UPS systems. Consult manuals and get technical answers to your questions.",
+    examples=["What is the autonomy?", "What is error E03?"],
+    textbox=gr.Textbox(placeholder="Enter your question here...", container=False, scale=7),
 )
